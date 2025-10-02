@@ -83,9 +83,9 @@ public class ContactList {
             contacts = gson.fromJson(isr, listType); // temporary
             fis.close();
         } catch (FileNotFoundException e) {
-            contacts = new ArrayList<Item>();
+            contacts = new ArrayList<Contact>();
         } catch (IOException e) {
-            contacts = new ArrayList<Item>();
+            contacts = new ArrayList<Contact>();
         }
     }
 
