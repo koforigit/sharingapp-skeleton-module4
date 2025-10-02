@@ -1,8 +1,7 @@
 package com.example.sharingapp;
+import java.util.UUID;
 
 public class Contact {
-    import java.util.UUID;
-
     private String username;
     private String email;
     private String id;
