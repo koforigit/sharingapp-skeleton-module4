@@ -74,6 +74,15 @@ public class ContactList {
         return false;
     }
 
+    public Contact getContactByUsername(String username){
+        for (Contact c : contacts) {
+            if (c.getUsername().equals(username)) {
+                return c;
+            }
+        }
+        return null;
+    }
+
     public void loadContacts(Context context){
         try {
             FileInputStream fis = context.openFileInput(FILENAME);
